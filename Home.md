@@ -111,7 +111,7 @@ ABET-App is designed for educational institutions pursuing ABET accreditation. P
 
 ## Quick Links
 
-- **[Installation Guide](Setup-and-Development-Guide)** - Get up and running quickly
+- **[Installation Guide](Developer-Setup)** - Get up and running quickly
 - **[User Manual](User-Guide)** - Complete user documentation
 - **[FAQ](FAQ)** - Frequently asked questions
 - **[Changelog](Changelog)** - Version history and updates
