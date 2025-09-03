@@ -61,7 +61,7 @@ The ABET Assessment App aims to simplify and automate many aspects of the accred
 ## Getting Started
 
 ### Quick Navigation
-- **[Setup and Installation Guide](Setup-and-Development-Guide)** - Complete instructions for setting up the development environment
+- **[Setup and Installation Guide](Developer-Setup)** - Complete instructions for setting up the development environment
 - **[User Guide](User-Guide)** - How to use the application for ABET assessment
 - **[Administrator Guide](Administrator-Guide)** - System administration and configuration
 - **[API Documentation](API-Documentation)** - Technical documentation for developers
