@@ -76,7 +76,7 @@ If you're a faculty member or program coordinator looking to use ABET-App for yo
 
 ### For Developers
 If you're looking to contribute to or customize ABET-App:
-1. Follow the [Setup and Development Guide](Setup-and-Development-Guide)
+1. Follow the [Setup and Development Guide](Developer-Setup)
 2. Review the [Contributing Guidelines](Contributing)
 3. Check the [API Documentation](API-Documentation) for technical details
 4. Join the development discussion in Issues and Pull Requests
