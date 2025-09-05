@@ -69,8 +69,6 @@ npm run build
 
 ### Running the Application
 
-### Running the Application
-
 #### Development Mode (with H2 Database)
 ```bash
 # Run with development profile
